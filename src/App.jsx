@@ -177,6 +177,14 @@ export default function App() {
             Contact Me
           </h2>
 
+          <p className="text-lg text-gray-300 mb-4">
+            📧 Email: bablugattu55@gmail.com
+          </p>
+
+          <p className="text-lg text-gray-300 mb-10">
+            📱 Phone: 6305053811
+          </p>
+
           <form className="flex flex-col gap-6">
 
             <input
@@ -204,7 +212,6 @@ export default function App() {
           </form>
         </div>
       </section>
-
       {/* Footer */}
       <footer className="text-center py-8 border-t border-gray-700 text-gray-400">
         © 2026 Gattu Jeevan Kumar. All rights reserved.
